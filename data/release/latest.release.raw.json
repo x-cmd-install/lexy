@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 15784,
       "digest": "sha256:6f26006026efa5692c13d1f3278713c508cdb07d74a2664e163ca534eef40193",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-11-17T13:09:54Z",
       "updated_at": "2026-11-17T13:09:55Z",
       "browser_download_url": "https://github.com/antoniorodr/lexy/releases/download/v0.7.0/lexy-0.7.0-py3-none-any.whl"
